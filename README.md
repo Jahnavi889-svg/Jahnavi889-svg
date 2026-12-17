@@ -1,6 +1,4 @@
-## Hi there 👋
-
-<!--# Hi, I'm Jahnavi Budida 👋
+# Hi, I'm Jahnavi Budida 👋
 
 ### Network Engineer | CCNA Certified | Aspiring Network Security Engineer
 
