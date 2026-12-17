@@ -1,6 +1,45 @@
 ## Hi there 👋
 
-<!--
+<!--# Hi, I'm Jahnavi Budida 👋
+
+### Network Engineer | CCNA Certified | Aspiring Network Security Engineer
+
+I'm a Network Engineer with 2+ years of experience in L1/L2 Network Operations and Support.
+
+I'm currently expanding my expertise in Network Security, with a focus on Palo Alto and Fortinet firewalls.
+
+### 💼 Professional Experience
+- 2+ years of experience in Network Operations and Support.
+- L1/L2 troubleshooting and incident management.
+- Experience with wireless, leased lines, Ethernet and fiber connectivity.
+- Network monitoring and troubleshooting.
+
+### 🛠️ Technical Skills
+- **Networking:** CCNA, Routing & Switching, VLANs, LAN/WAN
+- **Firewalls:** Palo Alto, FortiGate
+- **Security:** Security Policies, NAT, IPsec VPN, IKEv1/IKEv2
+- **Tools:** Cisco vManage
+
+### 🎓 Certifications
+- Cisco Certified Network Associate (CCNA 200-301)
+- Programming Essentials in Python
+- AWS Academy Cloud Foundations
+- Microsoft Azure AI Fundamentals
+
+### 🔬 Hands-on Labs
+- Palo Alto Firewall Configuration
+- Security Zones and Security Policies
+- Source NAT and Destination NAT
+- IPsec VPN concepts
+- Active/Passive High Availability
+- Virtual Wire and TAP deployments
+
+### 🎯 Career Objective
+Aspiring to grow as a Network Security Engineer by applying my networking experience and developing practical firewall skills.
+
+### 🤝 Connect with me
+- LinkedIn: https://www.linkedin.com/in/jahnavi-budida-b327603a8/
+
 **Jahnavi889-svg/Jahnavi889-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
