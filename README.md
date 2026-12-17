@@ -20,6 +20,15 @@ I'm currently expanding my expertise in Network Security, with a focus on Palo A
 - **Security:** Security Policies, NAT, IPsec VPN, IKEv1/IKEv2
 - **Tools:** Cisco vManage
 
+Networking
+Palo Alto
+FortiGate
+IPsec VPN
+Routing & Switching
+NAT
+IKEv1 / IKEv2
+Security Policies
+
 ### 🎓 Certifications
 - Cisco Certified Network Associate (CCNA 200-301)
 - Programming Essentials in Python
