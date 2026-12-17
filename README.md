@@ -20,14 +20,16 @@ I'm currently expanding my expertise in Network Security, with a focus on Palo A
 - **Security:** Security Policies, NAT, IPsec VPN, IKEv1/IKEv2
 - **Tools:** Cisco vManage
 
-Networking
-Palo Alto
-FortiGate
-IPsec VPN
-Routing & Switching
-NAT
-IKEv1 / IKEv2
-Security Policies
+### 🏅 Skills & Technologies
+
+![Networking](https://img.shields.io/badge/Networking-CCNA-blue)
+![Palo Alto](https://img.shields.io/badge/Palo_Alto-Firewall-orange)
+![FortiGate](https://img.shields.io/badge/FortiGate-Firewall-red)
+![IPsec VPN](https://img.shields.io/badge/IPsec-VPN-green)
+![Routing](https://img.shields.io/badge/Routing-Switching-blue)
+![NAT](https://img.shields.io/badge/NAT-Networking-purple)
+![IKE](https://img.shields.io/badge/IKEv1-IKEv2-orange)
+![Security Policies](https://img.shields.io/badge/Security-Policies-green)
 
 ### 🎓 Certifications
 - Cisco Certified Network Associate (CCNA 200-301)
